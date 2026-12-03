@@ -1,0 +1,39 @@
+[
+  {
+    "id": "demo-carta-familiar",
+    "title": "Carta de una tarde lluviosa",
+    "category": "letter",
+    "origin": "Dato sintético: recibida de una tía en 2012",
+    "significance": "Dato sintético: recuerda una conversación familiar sobre empezar de nuevo.",
+    "registeredAt": "2026-12-03T10:00:00.000Z",
+    "approximateDate": "2012-08-01",
+    "stories": [
+      {
+        "id": "demo-recuerdo-1",
+        "title": "La primera lectura",
+        "detail": "Dato sintético: fue leída durante una tarde de lluvia y guardada en un libro.",
+        "occurredAt": "2012-08-15"
+      }
+    ],
+    "careTasks": [
+      {
+        "id": "demo-cuidado-1",
+        "title": "Revisar el sobre sin manipular la carta de más",
+        "plannedFor": "2027-01-15",
+        "done": false,
+        "completionNote": ""
+      }
+    ]
+  },
+  {
+    "id": "demo-reloj-viaje",
+    "title": "Reloj de viaje",
+    "category": "object",
+    "origin": "Dato sintético: regalo familiar previo a un viaje",
+    "significance": "Dato sintético: simboliza el valor de llegar a tiempo a los encuentros importantes.",
+    "registeredAt": "2026-12-02T18:30:00.000Z",
+    "approximateDate": null,
+    "stories": [],
+    "careTasks": []
+  }
+]

@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  keepsakes:
+    path: /api/keepsakes
+    id: id
+    seed: seeds/keepsakes.json
